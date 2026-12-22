@@ -9,7 +9,7 @@ e.preventDefault();btn.disabled=true;msg.textContent='Comprobando la clave…'
 let stage=0
 try{
 if(!window.DecompressionStream||!crypto.subtle)throw Error()
-while(parts.length<1)await new Promise((ok,no)=>{let s=document.createElement('script');s.src='p'+parts.length+'.js?v=f2f732257074d3e2';s.onload=ok;s.onerror=no;document.head.append(s)})
+while(parts.length<1)await new Promise((ok,no)=>{let s=document.createElement('script');s.src='p'+parts.length+'.js?v=05a978f0d6ce7044';s.onload=ok;s.onerror=no;document.head.append(s)})
 let input=form.querySelector('input'),pass=await crypto.subtle.importKey('raw',new TextEncoder().encode(input.value.trim()),'PBKDF2',false,['deriveKey'])
 input.value=''
 let data=new Uint8Array(await new Blob(parts.map(bytes)).arrayBuffer())
